@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Naveen Siripuram — Full-Stack Python Developer portfolio. Django, React.js, REST APIs." />
+  <title>Naveen Siripuram | Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Particle Background -->
+  <canvas id="particles"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>NS<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <p class="hero-greeting animate-in">Hello, I'm</p>
+        <h1 class="hero-name animate-in">
+          <span class="name-highlight">Naveen</span> Siripuram
+        </h1>
+        <div class="hero-role animate-in">
+          <span class="typing-text" id="typingText"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-intro animate-in">
+          Full-Stack Python Developer from Hyderabad — building Django-powered apps,
+          RESTful APIs, and user-friendly web systems with React.js.
+        </p>
+        <div class="hero-actions animate-in">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-envelope"></i> Contact Me
+          </a>
+          <button class="btn btn-voice" id="voiceBtn" aria-label="Play voice introduction">
+            <i class="fas fa-volume-up" id="voiceIcon"></i>
+            <span id="voiceLabel">Voice Intro</span>
+          </button>
+        </div>
+        <div class="hero-social animate-in">
+          <a href="https://github.com/naveensiripuram" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/naveensiripuram" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:naveensiripuram39@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="tel:+917287832598" aria-label="Phone">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper animate-in">
+        <div class="image-ring ring-1"></div>
+        <div class="image-ring ring-2"></div>
+        <div class="image-ring ring-3"></div>
+        <div class="profile-card">
+          <div class="profile-photo">
+            <img src="assets/profile-anime.png" alt="Naveen Siripuram" id="profileImg"
+                 onerror="this.onerror=null; this.src='assets/profile.png';" />
+          </div>
+          <div class="profile-badge">
+            <i class="fas fa-code"></i>
+            <span>Available for Work</span>
+          </div>
+        </div>
+        <div class="floating-icons">
+          <div class="float-icon fi-1"><i class="fab fa-python"></i></div>
+          <div class="float-icon fi-2"><i class="fab fa-react"></i></div>
+          <div class="float-icon fi-3"><i class="fas fa-database"></i></div>
+          <div class="float-icon fi-4"><i class="fab fa-js"></i></div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Professional <span class="gradient-text">Summary</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card reveal">
+          <div class="about-icon">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <p class="about-text">
+            Full-Stack Python Developer with hands-on experience building Django-powered web applications
+            and RESTful APIs. Skilled in React.js, MySQL, and delivering user-friendly, role-based web systems.
+            Passionate about clean code, scalable architecture, and continuous growth in a professional
+            development environment.
+          </p>
+        </div>
+        <div class="about-stats reveal">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
+            <span class="stat-number" data-target="10">0</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <span class="stat-text">Hyderabad</span>
+            <span class="stat-label">Based In</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category glass-card reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-skill="Python"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-tag" data-skill="JavaScript"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="skill-tag" data-skill="SQL"><i class="fas fa-database"></i> SQL (MySQL)</span>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Python</span><span>90%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>JavaScript</span><span>80%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>SQL</span><span>85%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-server"></i></div>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">Django REST</span>
+            <span class="skill-tag">RESTful APIs</span>
+            <span class="skill-tag">CRUD</span>
+            <span class="skill-tag">Auth & Authorization</span>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Django</span><span>90%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>REST APIs</span><span>88%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-paint-brush"></i></div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-react"></i> React.js</span>
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">Bootstrap</span>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>React.js</span><span>82%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>HTML/CSS</span><span>88%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+            <h3>Tools & Concepts</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
+            <span class="skill-tag"><i class="fas fa-code"></i> VS Code</span>
+            <span class="skill-tag">Session Auth</span>
+            <span class="skill-tag">RBAC</span>
+            <span class="skill-tag">JSON Handling</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-visual pv-cinema">
+            <div class="project-icon"><i class="fas fa-film"></i></div>
+            <div class="project-glow"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span>Django</span><span>Python</span><span>MySQL</span><span>HTML/CSS</span>
+            </div>
+            <h3>CinemaGO</h3>
+            <p class="project-subtitle">Movie Ticket Booking Platform</p>
+            <ul class="project-features">
+              <li>Full-stack app for browsing movies, managing theatres & showtimes, seat selection & online payments</li>
+              <li>Role-based access for Admin, Theatre Manager & Customer</li>
+              <li>Integrated payment flow with booking confirmation & dynamic showtime management</li>
+              <li>Intuitive UI for seamless movie discovery and seat selection</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual pv-college">
+            <div class="project-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="project-glow"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span>Django</span><span>Python</span><span>MySQL</span><span>Bootstrap</span>
+            </div>
+            <h3>NextGen Junior College</h3>
+            <p class="project-subtitle">Student Management System</p>
+            <ul class="project-features">
+              <li>Student registration, fee management, academic records & result tracking</li>
+              <li>Relational database schema with admin dashboard & reporting features</li>
+              <li>Role-based access so staff and students see only relevant data</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual pv-ecommerce">
+            <div class="project-icon"><i class="fas fa-shopping-cart"></i></div>
+            <div class="project-glow"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span>Django</span><span>React.js</span><span>MySQL</span><span>Bootstrap</span>
+            </div>
+            <h3>eCommerce Website</h3>
+            <p class="project-subtitle">Full-Stack Platform</p>
+            <ul class="project-features">
+              <li>Complete eCommerce with user & admin modules and secure login</li>
+              <li>Product catalog, cart, wishlist, checkout, order history & profile management</li>
+              <li>Interactive admin dashboard for products, users & revenue insights</li>
+              <li>Responsive UI with product filtering, categories & search</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Background</span>
+        <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-icon"><i class="fas fa-university"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Oct 2020 – May 2024</span>
+              <h3>B.Tech — Computer Science & Engineering</h3>
+              <p>Vignana Bharathi Institute of Technology — Hyderabad, India</p>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-icon"><i class="fas fa-book"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Jun 2018 – Mar 2020</span>
+              <h3>Intermediate (MPC)</h3>
+              <p>Alphores Junior College — Karimnagar, Hyderabad</p>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-icon"><i class="fas fa-school"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Jun 2017 – Mar 2018</span>
+              <h3>SSC</h3>
+              <p>Alphores High School — Karimnagar, Hyderabad</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section certs-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Achievements</span>
+        <h2 class="section-title"><span class="gradient-text">Certifications</span></h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card reveal">
+          <div class="cert-badge">
+            <i class="fas fa-network-wired"></i>
+          </div>
+          <div class="cert-info">
+            <h3>CCNAv7: Introduction to Networks</h3>
+            <p>Cisco Networking Academy</p>
+          </div>
+          <div class="cert-shine"></div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-badge cert-oracle">
+            <i class="fas fa-database"></i>
+          </div>
+          <div class="cert-info">
+            <h3>Database Foundations (SQL & Data Security)</h3>
+            <p>Oracle Academy</p>
+          </div>
+          <div class="cert-shine"></div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-badge cert-infosys">
+            <i class="fab fa-python"></i>
+          </div>
+          <div class="cert-info">
+            <h3>Programming Fundamentals Using Python</h3>
+            <p>Infosys Springboard — Automation & Scripting</p>
+          </div>
+          <div class="cert-shine"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="contact-desc">
+            I'm open to new opportunities and collaborations. Feel free to reach out —
+            I'd love to hear from you!
+          </p>
+          <div class="contact-items">
+            <a href="mailto:naveensiripuram39@gmail.com" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">naveensiripuram39@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+917287832598" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91-7287832598</span>
+              </div>
+            </a>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Hyderabad, Telangana, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="https://github.com/naveensiripuram" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/naveensiripuram" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <form class="contact-form glass-card reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Hello Naveen, I'd like to connect..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 <strong>Naveen Siripuram</strong>. Built with passion & code.</p>
+      <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+      </button>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

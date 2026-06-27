@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Professional male portrait with hair and beard">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#e8b896"/>
+      <stop offset="45%" stop-color="#d4956a"/>
+      <stop offset="100%" stop-color="#b8734a"/>
+    </linearGradient>
+    <linearGradient id="skinShadow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a86540" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#a86540" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a2118"/>
+      <stop offset="100%" stop-color="#0d0a08"/>
+    </linearGradient>
+    <linearGradient id="beardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3d3028"/>
+      <stop offset="100%" stop-color="#1a1410"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#3730a3"/>
+    </linearGradient>
+    <radialGradient id="cheekGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8a878" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#e8a878" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="faceClip">
+      <ellipse cx="256" cy="228" rx="108" ry="122"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" fill="url(#bgGrad)"/>
+  <circle cx="256" cy="256" r="220" fill="#6366f1" opacity="0.08"/>
+  <circle cx="256" cy="240" r="180" fill="#818cf8" opacity="0.06"/>
+
+  <!-- Shoulders & shirt -->
+  <path d="M0 512 L0 360 Q80 300 256 290 Q432 300 512 360 L512 512 Z" fill="url(#shirtGrad)"/>
+  <path d="M170 360 L256 420 L342 360 L320 340 L256 355 L192 340 Z" fill="#6366f1" opacity="0.5"/>
+  <ellipse cx="256" cy="395" rx="95" ry="28" fill="#312e81" opacity="0.3"/>
+
+  <!-- Neck -->
+  <path d="M218 310 Q256 325 294 310 L300 365 Q256 378 212 365 Z" fill="url(#skinGrad)"/>
+  <path d="M218 310 Q256 325 294 310 L300 365 Q256 378 212 365 Z" fill="url(#skinShadow)"/>
+
+  <!-- Ears (behind hair) -->
+  <ellipse cx="148" cy="235" rx="18" ry="26" fill="url(#skinGrad)"/>
+  <ellipse cx="364" cy="235" rx="18" ry="26" fill="url(#skinGrad)"/>
+  <path d="M142 228 Q148 235 142 245" stroke="#b8734a" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M370 228 Q364 235 370 245" stroke="#b8734a" stroke-width="2" fill="none" opacity="0.5"/>
+
+  <!-- Face base -->
+  <ellipse cx="256" cy="228" rx="108" ry="122" fill="url(#skinGrad)"/>
+  <ellipse cx="256" cy="228" rx="108" ry="122" fill="url(#skinShadow)"/>
+
+  <!-- Cheek warmth -->
+  <ellipse cx="195" cy="255" rx="32" ry="22" fill="url(#cheekGlow)"/>
+  <ellipse cx="317" cy="255" rx="32" ry="22" fill="url(#cheekGlow)"/>
+
+  <!-- Beard base (full beard shape) -->
+  <path d="M148 248
+           Q148 310 180 355
+           Q220 395 256 398
+           Q292 395 332 355
+           Q364 310 364 248
+           Q340 320 256 335
+           Q172 320 148 248 Z" fill="url(#beardGrad)"/>
+
+  <!-- Face skin overlay (beard cutout on cheeks) -->
+  <ellipse cx="256" cy="218" rx="98" ry="108" fill="url(#skinGrad)"/>
+
+  <!-- Beard detail - jawline & chin -->
+  <path d="M158 268 Q165 330 200 360 Q256 382 312 360 Q347 330 354 268
+           Q320 340 256 348 Q192 340 158 268 Z" fill="url(#beardGrad)" opacity="0.95"/>
+  <!-- Beard texture strokes -->
+  <g stroke="#2a2118" stroke-width="1.2" opacity="0.25" fill="none">
+    <path d="M200 310 Q210 330 205 350"/>
+    <path d="M220 325 Q230 345 225 365"/>
+    <path d="M240 335 Q248 355 245 372"/>
+    <path d="M256 340 Q256 360 256 378"/>
+    <path d="M272 335 Q264 355 267 372"/>
+    <path d="M292 325 Q282 345 287 365"/>
+    <path d="M312 310 Q302 330 307 350"/>
+  </g>
+
+  <!-- Mustache -->
+  <path d="M210 268 Q230 278 256 274 Q282 278 302 268
+           Q290 290 256 292 Q222 290 210 268 Z" fill="url(#beardGrad)"/>
+  <path d="M218 272 Q240 282 256 280 Q272 282 294 272" stroke="#1a1410" stroke-width="1" fill="none" opacity="0.3"/>
+
+  <!-- Mouth (visible between mustache) -->
+  <path d="M228 296 Q256 308 284 296" stroke="#a86540" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M234 298 Q256 304 278 298" fill="#c4845c" opacity="0.5"/>
+
+  <!-- Nose -->
+  <path d="M256 238 L246 278 Q256 286 266 278 Z" fill="#c4845c" opacity="0.45"/>
+  <path d="M248 272 Q256 276 264 272" stroke="#a86540" stroke-width="1.5" fill="none" opacity="0.6"/>
+
+  <!-- Eyes -->
+  <ellipse cx="210" cy="228" rx="22" ry="14" fill="#fff"/>
+  <ellipse cx="302" cy="228" rx="22" ry="14" fill="#fff"/>
+  <ellipse cx="212" cy="229" rx="13" ry="13" fill="#3d2b1f"/>
+  <ellipse cx="304" cy="229" rx="13" ry="13" fill="#3d2b1f"/>
+  <circle cx="216" cy="225" r="4" fill="#fff" opacity="0.9"/>
+  <circle cx="308" cy="225" r="4" fill="#fff" opacity="0.9"/>
+  <ellipse cx="212" cy="232" rx="7" ry="4" fill="#1a1008" opacity="0.15"/>
+
+  <!-- Eyebrows (thick, natural) -->
+  <path d="M178 205 Q210 192 232 202" stroke="url(#hairGrad)" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M280 202 Q302 192 334 205" stroke="url(#hairGrad)" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+  <!-- Hair - top volume -->
+  <path d="M138 210
+           Q130 120 200 88
+           Q256 72 312 88
+           Q382 120 374 210
+           Q370 155 340 125
+           Q300 98 256 95
+           Q212 98 172 125
+           Q142 155 138 210 Z" fill="url(#hairGrad)"/>
+
+  <!-- Hair - side layers -->
+  <path d="M138 210 Q125 260 135 300 Q148 270 148 230 Q145 195 138 210 Z" fill="url(#hairGrad)"/>
+  <path d="M374 210 Q387 260 377 300 Q364 270 364 230 Q367 195 374 210 Z" fill="url(#hairGrad)"/>
+
+  <!-- Hair highlights -->
+  <path d="M190 105 Q256 88 322 105 Q290 98 256 96 Q222 98 190 105 Z" fill="#4a3f35" opacity="0.5"/>
+  <path d="M210 115 Q256 102 302 115" stroke="#5c4f42" stroke-width="3" fill="none" opacity="0.4" stroke-linecap="round"/>
+
+  <!-- Hair fringe / front strands -->
+  <path d="M172 145 Q195 130 220 148 Q200 160 185 175 Q170 162 172 145 Z" fill="#1a1410" opacity="0.7"/>
+  <path d="M220 148 Q256 132 292 148 Q278 165 256 170 Q234 165 220 148 Z" fill="#2a2118" opacity="0.8"/>
+  <path d="M292 148 Q317 130 340 145 Q330 162 315 175 Q300 160 292 148 Z" fill="#1a1410" opacity="0.7"/>
+
+  <!-- Subtle face contour -->
+  <ellipse cx="256" cy="228" rx="108" ry="122" fill="none" stroke="#a86540" stroke-width="1" opacity="0.12"/>
+
+  <!-- Portrait ring accent -->
+  <circle cx="256" cy="250" r="230" fill="none" stroke="#6366f1" stroke-width="2.5" opacity="0.35"/>
+  <circle cx="256" cy="250" r="238" fill="none" stroke="#818cf8" stroke-width="1" opacity="0.2"/>
+</svg>
